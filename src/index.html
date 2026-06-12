@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Abdii Husein - IT Student & Developer | Networking, Programming & AI Enthusiast from Ethiopia"/>
+<title>Abdii Husein | IT Developer & Network Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<script>
+  (function(){
+    try{
+      const saved = localStorage.getItem('theme');
+      if(saved === 'light' || saved === 'dark'){
+        document.documentElement.setAttribute('data-theme', saved);
+      } else if(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches){
+        document.documentElement.setAttribute('data-theme','dark');
+      } else if(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches){
+        document.documentElement.setAttribute('data-theme','light');
+      }
+    }catch(e){}
+  })();
+</script>
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+<a href="#hero" class="skip-link">Skip to content</a>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-text">AH</div>
+  <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+</div>
+
+<!-- PARTICLES -->
+<canvas id="particles"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">Abdii<span style="color:var(--accent2)">.</span>dev</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+    <button class="hamburger" id="hamburger" aria-controls="mobileNav" aria-expanded="false" aria-label="Open mobile menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" id="mobileClose" aria-label="Close mobile menu"><i class="fas fa-times" aria-hidden="true"></i></button>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span>Available for Opportunities</span>
+    </div>
+    <h1 class="hero-name">
+      <span class="line1">Abdii</span>
+      <span class="line2">Husein</span>
+    </h1>
+    <div class="typing-wrap">
+      <span id="typingText"></span><span class="typing-cursor">|</span>
+    </div>
+    <p class="hero-desc">
+      Passionate IT developer from Ethiopia with expertise in full-stack development, networking infrastructure, and AI fundamentals — building tomorrow's digital solutions today.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary"><i class="fas fa-rocket"></i> View My Work</a>
+      <a href="#contact" class="btn-outline"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+      <a id="downloadCV" href="../assets/Abdii_Husein_CV.pdf" class="btn-outline"><i class="fas fa-download"></i> Download CV</a>
+    </div>
+    <div class="hero-socials">
+      <a href="mailto:abdiihuseen31@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+      <a href="tel:+251922757433" class="social-icon" title="Phone"><i class="fas fa-phone"></i></a>
+      <a href="#" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+      <a href="#" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- COUNTERS -->
+<div class="counters-section">
+  <div class="counters-grid">
+    <div class="counter-item reveal">
+      <div class="counter-num"><span class="counter" data-target="7">0</span><span class="counter-suffix">+</span></div>
+      <div class="counter-label">Languages & Frameworks</div>
+    </div>
+    <div class="counter-item reveal reveal-delay-1">
+      <div class="counter-num"><span class="counter" data-target="5">0</span><span class="counter-suffix">+</span></div>
+      <div class="counter-label">Certifications Earned</div>
+    </div>
+    <div class="counter-item reveal reveal-delay-2">
+      <div class="counter-num"><span class="counter" data-target="4">0</span><span class="counter-suffix">+</span></div>
+      <div class="counter-label">Projects Built</div>
+    </div>
+    <div class="counter-item reveal reveal-delay-3">
+      <div class="counter-num"><span class="counter" data-target="3">0</span></div>
+      <div class="counter-label">Years of Study</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-avatar reveal">
+        <div class="avatar-bg" style="animation:float 4s ease-in-out infinite">
+          <div class="avatar-initials">AH</div>
+        </div>
+        <div class="avatar-badge">🇪🇹 Jimma, Ethiopia</div>
+      </div>
+      <div class="about-text reveal reveal-delay-1">
+        <div class="section-label">About Me</div>
+        <div class="about-quote">
+          Engineering digital futures with <span>code</span>, networks & <span>intelligence</span>.
+        </div>
+        <p class="about-p">
+          I'm a final-year BSc Information Technology student at Jimma University with a strong academic record (CGPA 3.0/4.0). My passion lies at the intersection of software development, network engineering, and artificial intelligence — disciplines I've been actively building expertise in through Cisco, Huawei, and national programs.
+        </p>
+        <p class="about-p">
+          With hands-on experience in Java, Python, Kotlin, PHP, JavaScript, and database systems, I build full-stack solutions and Android applications. My networking foundation covers routing & switching, TCP/IP, and WLAN architectures — allowing me to think holistically about systems from the ground up.
+        </p>
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-num">3.0</div>
+            <div class="stat-label">CGPA / 4.0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">7+</div>
+            <div class="stat-label">Tech Skills</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Languages</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="skills-header">
+      <div>
+        <div class="section-label">Technical Arsenal</div>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+      </div>
+      <p class="section-sub">A curated set of tools and technologies I use to build powerful, scalable systems.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-category reveal">
+        <div class="cat-icon blue"><i class="fas fa-code"></i></div>
+        <div class="cat-title">Programming Languages</div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Java</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill blue" data-width="85%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Python</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill blue" data-width="80%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">JavaScript</span><span class="skill-pct">78%</span></div><div class="skill-bar"><div class="skill-fill blue" data-width="78%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Kotlin (Android)</span><span class="skill-pct">72%</span></div><div class="skill-bar"><div class="skill-fill blue" data-width="72%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">PHP</span><span class="skill-pct">70%</span></div><div class="skill-bar"><div class="skill-fill blue" data-width="70%"></div></div></div>
+      </div>
+      <div class="skill-category reveal reveal-delay-1">
+        <div class="cat-icon purple"><i class="fas fa-globe"></i></div>
+        <div class="cat-title">Web &amp; Frontend</div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">HTML5 / CSS3</span><span class="skill-pct">88%</span></div><div class="skill-bar"><div class="skill-fill purple" data-width="88%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">JavaScript (DOM)</span><span class="skill-pct">76%</span></div><div class="skill-bar"><div class="skill-fill purple" data-width="76%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">PHP Backend</span><span class="skill-pct">70%</span></div><div class="skill-bar"><div class="skill-fill purple" data-width="70%"></div></div></div>
+        <div class="skill-tag-wrap" style="margin-top:16px">
+          <div style="font-size:0.8rem;color:var(--text3);margin-bottom:8px;font-family:var(--font-mono)">Tools & Editors</div>
+          <div class="skill-tags">
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">NetBeans</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Android Studio</span>
+          </div>
+        </div>
+      </div>
+      <div class="skill-category reveal reveal-delay-2">
+        <div class="cat-icon green"><i class="fas fa-network-wired"></i></div>
+        <div class="cat-title">Networking</div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Routing &amp; Switching</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill green" data-width="80%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">TCP/IP Protocol</span><span class="skill-pct">82%</span></div><div class="skill-bar"><div class="skill-fill green" data-width="82%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">WLAN Architecture</span><span class="skill-pct">75%</span></div><div class="skill-bar"><div class="skill-fill green" data-width="75%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Network Security</span><span class="skill-pct">65%</span></div><div class="skill-bar"><div class="skill-fill green" data-width="65%"></div></div></div>
+      </div>
+      <div class="skill-category reveal reveal-delay-3">
+        <div class="cat-icon orange"><i class="fas fa-database"></i></div>
+        <div class="cat-title">Data &amp; AI</div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">MySQL</span><span class="skill-pct">82%</span></div><div class="skill-bar"><div class="skill-fill orange" data-width="82%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Apache Derby</span><span class="skill-pct">70%</span></div><div class="skill-bar"><div class="skill-fill orange" data-width="70%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">Big Data Concepts</span><span class="skill-pct">65%</span></div><div class="skill-bar"><div class="skill-fill orange" data-width="65%"></div></div></div>
+        <div class="skill-item"><div class="skill-top"><span class="skill-name">AI / Data Science</span><span class="skill-pct">68%</span></div><div class="skill-bar"><div class="skill-fill orange" data-width="68%"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-label">My Journey</div>
+    <h2 class="section-title">Experience &amp; Training</h2>
+    <p class="section-sub">A continuous journey of learning, building, and growing through programs and real-world practice.</p>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tl-meta">
+            <span class="tl-date">2022/23 – Present</span>
+            <span class="tl-type">University</span>
+          </div>
+          <div class="tl-title">BSc Information Technology Student</div>
+          <div class="tl-org">Jimma University, Ethiopia</div>
+          <div class="tl-desc">Pursuing a comprehensive IT degree covering programming, databases, networking, software engineering, AI fundamentals, and systems design. Maintaining a 3.0/4.0 CGPA while actively self-developing through external certification programs.</div>
+          <div class="tl-tags">
+            <span class="skill-tag">Programming</span><span class="skill-tag">Databases</span><span class="skill-tag">Networking</span><span class="skill-tag">AI</span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tl-meta">
+            <span class="tl-date">2026</span>
+            <span class="tl-type">Certification Program</span>
+          </div>
+          <div class="tl-title">Cisco CCNA Routing &amp; Switching</div>
+          <div class="tl-org">Cisco Networking Academy</div>
+          <div class="tl-desc">Completed the CCNA learning program covering fundamental and advanced networking concepts including router configuration, switching technologies, VLAN management, TCP/IP protocol suite, and network troubleshooting methodologies.</div>
+          <div class="tl-tags">
+            <span class="skill-tag">Cisco IOS</span><span class="skill-tag">VLAN</span><span class="skill-tag">Subnetting</span><span class="skill-tag">OSPF</span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tl-meta">
+            <span class="tl-date">2024 – Present</span>
+            <span class="tl-type">Training & Certification</span>
+          </div>
+          <div class="tl-title">Huawei ICT Academy Programs</div>
+          <div class="tl-org">Huawei Talent Online</div>
+          <div class="tl-desc">Currently advancing through three Huawei programs simultaneously: AI Overview & Network Architecture, HCIP Big Data Developer V2.0, and HCIA WLAN V3.0 — building enterprise-grade skills in AI infrastructure and wireless network deployment.</div>
+          <div class="tl-tags">
+            <span class="skill-tag">AI Infrastructure</span><span class="skill-tag">Big Data</span><span class="skill-tag">WLAN</span><span class="skill-tag">Huawei Cloud</span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item reveal reveal-delay-3">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="tl-meta">
+            <span class="tl-date">2023</span>
+            <span class="tl-type">National Program</span>
+          </div>
+          <div class="tl-title">5 Million Ethiopian Coders Initiative</div>
+          <div class="tl-org">Ethiopian Ministry of Innovation and Technology</div>
+          <div class="tl-desc">Certified participant in Ethiopia's landmark national digital transformation program, covering programming fundamentals, AI concepts, Android development with Kotlin, and data science foundations — contributing to the nation's digital workforce development.</div>
+          <div class="tl-tags">
+            <span class="skill-tag">Python</span><span class="skill-tag">AI Basics</span><span class="skill-tag">Kotlin</span><span class="skill-tag">Data Science</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-label">Portfolio</div>
+    <h2 class="section-title">Featured GitHub Projects</h2>
+    <p class="section-sub">Every public project from my GitHub repositories, covering web, desktop, automation, and AI work.</p>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-img p1"><div class="project-img-inner">🌐</div></div>
+        <div class="project-body">
+          <div class="project-title">PRODIGY_WD_01</div>
+          <div class="project-desc">My first internship web development task at Prodigy Infotech, built as a responsive static site using HTML, CSS, and JavaScript.</div>
+          <div class="project-tech">
+            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Abdi698/PRODIGY_WD_01" class="proj-link github"><i class="fab fa-github"></i> Code</a>
+            <a href="https://abdi698.github.io/PRODIGY_WD_01/" class="proj-link demo"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-img p2"><div class="project-img-inner">⏱️</div></div>
+        <div class="project-body">
+          <div class="project-title">AH-Stopwatch</div>
+          <div class="project-desc">A fully functional web-based digital stopwatch with start/pause/reset controls, built with HTML, CSS, and JavaScript.</div>
+          <div class="project-tech">
+            <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Abdi698/AH-Stopwatch" class="proj-link github"><i class="fab fa-github"></i> Code</a>
+            <a href="https://abdi698.github.io/AH-Stopwatch/" class="proj-link demo"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-img p3"><div class="project-img-inner">🗂️</div></div>
+        <div class="project-body">
+          <div class="project-title">Leave Management System</div>
+          <div class="project-desc">A PHP + MySQL leave management system with manager and employee roles for leave requests, approvals, and attendance tracking.</div>
+          <div class="project-tech">
+            <span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Abdi698/Leave_management" class="proj-link github"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/Abdi698/Leave_management" class="proj-link demo"><i class="fas fa-external-link-alt"></i> Repo</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-img p4"><div class="project-img-inner">💻</div></div>
+        <div class="project-body">
+          <div class="project-title">JavaFX Task Manager</div>
+          <div class="project-desc">A JavaFX desktop task manager app showcasing task creation, editing, and visual task organization with a polished GUI.</div>
+          <div class="project-tech">
+            <span class="tech-tag">Java</span><span class="tech-tag">JavaFX</span><span class="tech-tag">FXML</span><span class="tech-tag">Desktop</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Abdi698/javafx_task_manager" class="proj-link github"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/Abdi698/javafx_task_manager" class="proj-link demo"><i class="fas fa-external-link-alt"></i> Repo</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-4">
+        <div class="project-img p5"><div class="project-img-inner">🧾</div></div>
+        <div class="project-body">
+          <div class="project-title">Membership App</div>
+          <div class="project-desc">A JavaFX membership management system with DerbyDB integration for registration, login, and member dashboards.</div>
+          <div class="project-tech">
+            <span class="tech-tag">Java</span><span class="tech-tag">JavaFX</span><span class="tech-tag">Apache Derby</span><span class="tech-tag">Database</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Abdi698/membershipapp_using_java_and_derbydb" class="proj-link github"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/Abdi698/membershipapp_using_java_and_derbydb" class="proj-link demo"><i class="fas fa-external-link-alt"></i> Repo</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-5">
+        <div class="project-img p6"><div class="project-img-inner">🤖</div></div>
+        <div class="project-body">
+          <div class="project-title">wu-bot</div>
+          <div class="project-desc">A Python automation bot for chat or service workflows, demonstrating scripting, API integration, and bot logic.</div>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span><span class="tech-tag">APIs</span><span class="tech-tag">Automation</span><span class="tech-tag">Bots</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Abdi698/wu-bot" class="proj-link github"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/Abdi698/wu-bot" class="proj-link demo"><i class="fas fa-external-link-alt"></i> Repo</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-6">
+        <div class="project-img p7"><div class="project-img-inner">🧠</div></div>
+        <div class="project-body">
+          <div class="project-title">add5bot</div>
+          <div class="project-desc">A Python bot project focused on automation and interaction, showcasing event handling and workflow scripting.</div>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span><span class="tech-tag">Bots</span><span class="tech-tag">Automation</span><span class="tech-tag">Scripting</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Abdi698/add5bot" class="proj-link github"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/Abdi698/add5bot" class="proj-link demo"><i class="fas fa-external-link-alt"></i> Repo</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-7">
+        <div class="project-img p8"><div class="project-img-inner">💬</div></div>
+        <div class="project-body">
+          <div class="project-title">FAQs_AI_Chatbot</div>
+          <div class="project-desc">A simple AI chatbot built for course work, designed to answer FAQ-style prompts using Python.</div>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span><span class="tech-tag">AI</span><span class="tech-tag">Chatbot</span><span class="tech-tag">NLP</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Abdi698/FAQs_AI_Chatbot" class="proj-link github"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/Abdi698/FAQs_AI_Chatbot" class="proj-link demo"><i class="fas fa-external-link-alt"></i> Repo</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-8">
+        <div class="project-img p9"><div class="project-img-inner">👨‍💻</div></div>
+        <div class="project-body">
+          <div class="project-title">Abdi698</div>
+          <div class="project-desc">My GitHub profile repository, representing my public portfolio and developer presence online.</div>
+          <div class="project-tech">
+            <span class="tech-tag">Markdown</span><span class="tech-tag">GitHub</span><span class="tech-tag">Portfolio</span><span class="tech-tag">Profile</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Abdi698/Abdi698" class="proj-link github"><i class="fab fa-github"></i> Code</a>
+            <a href="https://github.com/Abdi698" class="proj-link demo"><i class="fas fa-external-link-alt"></i> Profile</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION & CERTS -->
+<section id="education">
+  <div class="container">
+    <div class="section-label">Credentials</div>
+    <h2 class="section-title">Education &amp; Certifications</h2>
+    <p class="section-sub">Formal education combined with industry-recognized certifications from global tech leaders.</p>
+    <div class="edu-cert-grid">
+      <div>
+        <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--text3);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:20px">🎓 Education</div>
+        <div class="edu-cards">
+          <div class="edu-card reveal">
+            <div class="edu-icon">🏛️</div>
+            <div class="edu-title">BSc in Information Technology</div>
+            <div class="edu-org">Jimma University, Ethiopia</div>
+            <div class="edu-meta">
+              <span class="edu-tag">2022/23 – Present</span>
+              <span class="edu-tag">CGPA: 3.04 / 4.0</span>
+              <span class="edu-tag" style="color:var(--accent3)">Active</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="font-family:var(--font-mono);font-size:0.75rem;color:var(--text3);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:20px">📜 Certifications</div>
+        <div class="cert-list">
+          <div class="cert-item reveal">
+            <div class="cert-icon cisco"><i class="fas fa-network-wired"></i></div>
+            <div class="cert-body">
+              <div class="cert-name">CCNA Routing &amp; Switching</div>
+              <div class="cert-issuer">Cisco Networking Academy</div>
+            </div>
+            <div class="cert-status done">Certified</div>
+          </div>
+          <div class="cert-item reveal reveal-delay-1">
+            <div class="cert-icon huawei"><i class="fas fa-brain"></i></div>
+            <div class="cert-body">
+              <div class="cert-name">AI Overview &amp; Network Architecture</div>
+              <div class="cert-issuer">Huawei Talent Online</div>
+            </div>
+            <div class="cert-status progress">In Progress</div>
+          </div>
+          <div class="cert-item reveal reveal-delay-2">
+            <div class="cert-icon huawei"><i class="fas fa-database"></i></div>
+            <div class="cert-body">
+              <div class="cert-name">HCIP – Big Data Developer V2.0</div>
+              <div class="cert-issuer">Huawei Talent Online</div>
+            </div>
+            <div class="cert-status progress">In Progress</div>
+          </div>
+          <div class="cert-item reveal reveal-delay-3">
+            <div class="cert-icon huawei"><i class="fas fa-wifi"></i></div>
+            <div class="cert-body">
+              <div class="cert-name">HCIA – WLAN V3.0</div>
+              <div class="cert-issuer">Huawei Talent Online</div>
+            </div>
+            <div class="cert-status progress">In Progress</div>
+          </div>
+          <div class="cert-item reveal">
+            <div class="cert-icon gov"><i class="fas fa-flag"></i></div>
+            <div class="cert-body">
+              <div class="cert-name">5 Million Ethiopian Coders</div>
+              <div class="cert-issuer">Ethiopian Ministry of Innovation &amp; Technology</div>
+            </div>
+            <div class="cert-status done">Certified</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-label">What I Offer</div>
+    <h2 class="section-title">Services</h2>
+    <p class="section-sub">Professional services I provide, combining software craftsmanship with systems expertise.</p>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <span class="svc-icon">💻</span>
+        <div class="svc-title">Full-Stack Web Development</div>
+        <div class="svc-desc">Building responsive, scalable web applications using PHP, JavaScript, HTML/CSS, and MySQL — from front-end design to back-end APIs and database architecture.</div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <span class="svc-icon">📱</span>
+        <div class="svc-title">Android App Development</div>
+        <div class="svc-desc">Developing native Android applications with Kotlin in Android Studio, delivering smooth UX, local data persistence, and modern Material Design principles.</div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <span class="svc-icon">🔗</span>
+        <div class="svc-title">Network Design &amp; Configuration</div>
+        <div class="svc-desc">Designing and configuring enterprise network infrastructures including routing, switching, VLAN setup, TCP/IP addressing, and WLAN deployments based on Cisco CCNA principles.</div>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <span class="svc-icon">🤖</span>
+        <div class="svc-title">AI &amp; Data Science Solutions</div>
+        <div class="svc-desc">Applying Python and data science fundamentals to analyze datasets, build basic predictive models, and create visual dashboards that turn raw data into actionable insights.</div>
+      </div>
+      <div class="service-card reveal">
+        <span class="svc-icon">🗄️</span>
+        <div class="svc-title">Database Design &amp; Management</div>
+        <div class="svc-desc">Designing optimized relational database schemas, writing complex SQL queries, and managing MySQL and Apache Derby databases for web and desktop applications.</div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <span class="svc-icon">☕</span>
+        <div class="svc-title">Java Desktop Applications</div>
+        <div class="svc-desc">Building robust Java desktop applications with GUI interfaces using NetBeans, covering object-oriented design patterns, event-driven programming, and system integration.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials removed -->
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label">Let's Connect</div>
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-lead">Ready to build something <span>extraordinary</span> together?</div>
+        <div class="contact-desc">Whether you have a project in mind, an opportunity to share, or just want to say hello — my inbox is always open. I'm actively looking for entry-level positions and internship opportunities in IT, networking, and software development.</div>
+        <div class="contact-items">
+          <a href="mailto:abdiihuseen31@gmail.com" class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-text">abdiihuseen31@gmail.com</div>
+            </div>
+          </a>
+          <a href="tel:+251922757433" class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <div class="contact-item-label">Phone</div>
+              <div class="contact-item-text">+251 922 757 433</div>
+            </div>
+          </a>
+          <div class="contact-item" style="cursor:default">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="contact-item-label">Location</div>
+              <div class="contact-item-text">Jimma, Ethiopia 🇪🇹</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form reveal reveal-delay-1">
+        <div class="form-group">
+          <label class="form-label">// your_name</label>
+          <input type="text" class="form-input" placeholder="John Doe"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">// your_email</label>
+          <input type="email" class="form-input" placeholder="john@company.com"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">// subject</label>
+          <input type="text" class="form-input" placeholder="Job Opportunity / Project / Collaboration"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">// message</label>
+          <textarea class="form-textarea" placeholder="Tell me about what you have in mind..."></textarea>
+        </div>
+        <button id="formSubmit" class="form-submit">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Abdii<span style="color:var(--text3)">.</span>dev</div>
+  <div class="footer-tagline">// Building tomorrow's digital infrastructure — one commit at a time.</div>
+  <div class="footer-socials">
+    <a href="mailto:abdiihuseen31@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+    <a href="tel:+251922757433" class="social-icon" title="Phone"><i class="fas fa-phone"></i></a>
+    <a href="#" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+    <a href="#" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+  </div>
+  <div class="footer-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="footer-copy">© 2026 <span>Abdii Husein</span>. All rights reserved. Built with 🔥 & passion.</div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
